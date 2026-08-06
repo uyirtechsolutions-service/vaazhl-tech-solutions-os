@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaazhl Tech Solutions</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="mainNavbar">
+    <div class="navbar-inner">
+      <a href="#home" class="logo-mark">
+        <div class="logo-icon">
+          <i class="fa-solid fa-bolt"></i>
+        </div>
+        <div class="logo-name">
+          <strong>Vaazhl Tech</strong>
+          <span>Solutions</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#testimonials">Testimonials</a>
+        <a href="#about">About</a>
+        <a href="#contact">Reach Us</a>
+      </div>
+      <div class="nav-actions">
+        <a href="#contact" class="btn-primary nav-cta-desktop">Get Started</a>
+        <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══ MOBILE DRAWER ═══ -->
+  <div class="mobile-overlay" id="mobileDrawer">
+    <div class="mobile-drawer">
+      <div class="mobile-drawer-header">
+        <span class="mobile-drawer-title">Navigation</span>
+        <button id="closeDrawerBtn" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <a href="#testimonials" class="mobile-nav-link">Testimonials</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#contact" class="mobile-nav-link">Reach Us</a>
+      <div class="mobile-drawer-actions">
+        <a href="#contact" class="btn-primary" style="width:100%;text-align:center;">Get Started</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ SECTION 1 — HERO ═══ -->
+  <section class="section-hero" id="home">
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+    <div class="bg-grid"></div>
+    <!-- Animated Coding Symbols Background -->
+    <div class="code-particles" aria-hidden="true">
+      <span class="code-sym" style="--x:5%;--y:10%;--d:12s;--s:1.2;--r:15deg;"></></span>
+      <span class="code-sym" style="--x:15%;--y:75%;--d:18s;--s:0.9;--r:-10deg;">{ }</span>
+      <span class="code-sym" style="--x:25%;--y:20%;--d:14s;--s:1.4;--r:25deg;">#</span>
+      <span class="code-sym" style="--x:35%;--y:85%;--d:20s;--s:1.1;--r:-20deg;"><></span>
+      <span class="code-sym" style="--x:45%;--y:15%;--d:16s;--s:0.8;--r:10deg;">//</span>
+      <span class="code-sym" style="--x:55%;--y:70%;--d:22s;--s:1.3;--r:-15deg;">*</span>
+      <span class="code-sym" style="--x:65%;--y:30%;--d:13s;--s:1.0;--r:30deg;">&&</span>
+      <span class="code-sym" style="--x:75%;--y:80%;--d:19s;--s:1.5;--r:-25deg;">( )</span>
+      <span class="code-sym" style="--x:85%;--y:25%;--d:15s;--s:0.7;--r:20deg;">[ ]</span>
+      <span class="code-sym" style="--x:92%;--y:60%;--d:21s;--s:1.2;--r:-8deg;">=></span>
+      <span class="code-sym" style="--x:8%;--y:50%;--d:17s;--s:1.0;--r:12deg;">;</span>
+      <span class="code-sym" style="--x:20%;--y:45%;--d:24s;--s:0.85;--r:-18deg;">const</span>
+      <span class="code-sym" style="--x:40%;--y:55%;--d:11s;--s:1.15;--r:22deg;">fn()</span>
+      <span class="code-sym" style="--x:60%;--y:40%;--d:23s;--s:0.95;--r:-12deg;">import</span>
+      <span class="code-sym" style="--x:78%;--y:50%;--d:16s;--s:1.25;--r:18deg;">npm</span>
+      <span class="code-sym" style="--x:90%;--y:12%;--d:20s;--s:0.75;--r:-30deg;">git</span>
+      <span class="code-sym" style="--x:12%;--y:90%;--d:14s;--s:1.05;--r:8deg;">API</span>
+      <span class="code-sym" style="--x:50%;--y:92%;--d:25s;--s:0.9;--r:-22deg;">SQL</span>
+      <span class="code-sym" style="--x:70%;--y:8%;--d:18s;--s:1.35;--r:28deg;">HTML</span>
+      <span class="code-sym" style="--x:30%;--y:5%;--d:15s;--s:0.8;--r:-14deg;">CSS</span>
+      <span class="code-sym" style="--x:82%;--y:95%;--d:22s;--s:1.1;--r:16deg;">JS</span>
+      <span class="code-sym" style="--x:5%;--y:35%;--d:19s;--s:0.7;--r:-6deg;">React</span>
+      <span class="code-sym" style="--x:95%;--y:38%;--d:13s;--s:1.4;--r:24deg;">Node</span>
+      <span class="code-sym" style="--x:48%;--y:65%;--d:21s;--s:0.65;--r:-28deg;">{...}</span>
+      <span class="code-sym" style="--x:22%;--y:28%;--d:17s;--s:1.15;--r:14deg;">await</span>
+      <span class="code-sym" style="--x:68%;--y:18%;--d:24s;--s:0.88;--r:-16deg;">class</span>
+      <span class="code-sym" style="--x:38%;--y:78%;--d:12s;--s:1.3;--r:20deg;">export</span>
+      <span class="code-sym" style="--x:88%;--y:72%;--d:20s;--s:0.78;--r:-10deg;">async</span>
+      <span class="code-sym" style="--x:15%;--y:62%;--d:16s;--s:1.05;--r:26deg;">.js</span>
+      <span class="code-sym" style="--x:55%;--y:35%;--d:23s;--s:0.92;--r:-20deg;">.tsx</span>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-area reveal">
+        <h1 class="hero-title">Build Your Vision with <em>Vaazhl Tech</em></h1>
+        <p class="hero-sub">We craft modern web applications, mobile solutions, and digital experiences that help businesses grow and innovate.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn-primary">Start a Project</a>
+          <a href="#about" class="btn-ghost">Learn More</a>
+        </div>
+      </div>
+
+      <div class="services-row reveal">
+        <div class="svc-card">
+          <div class="svc-icon">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <h3>Web Development</h3>
+          <p>Modern, responsive web applications</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+          </div>
+          <h3>Mobile Apps</h3>
+          <p>Cross-platform mobile solutions</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">
+            <i class="fa-solid fa-palette"></i>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Beautiful, intuitive interfaces</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3>Consulting</h3>
+          <p>Strategic tech guidance</p>
+        </div>
+      </div>
+
+      <div class="bottom-row reveal">
+        <div class="stats-strip">
+          <div class="stat-item">
+            <div class="stat-num">25+</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">20+</div>
+            <div class="stat-label">Clients</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">3+</div>
+            <div class="stat-label">Years</div>
+          </div>
+        </div>
+        <div class="contact-strip">
+          <a href="mailto:vaazhltechsolutions@gmail.com" class="contact-item">
+            <span class="contact-item-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </span>
+            vaazhltechsolutions@gmail.com
+          </a>
+          <a href="tel:+917904889787" class="contact-item">
+            <span class="contact-item-icon">
+              <i class="fa-solid fa-phone"></i>
+            </span>
+            +91 7904889787
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SECTION 2 — TESTIMONIALS ═══ -->
+  <section class="section-testimonials" id="testimonials">
+    <div class="section-pad">
+      <div class="section-header reveal">
+        <div class="section-header-label">Testimonials</div>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-desc">Real feedback from businesses we've helped transform digitally.</p>
+      </div>
+      <div class="testi-slider">
+      <div class="testi-slider-track">
+          <div class="testi-card reveal">
+            <div class="testi-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testi-quote">"Vaazhl Tech delivered an exceptional web application that exceeded our expectations. Their attention to detail and technical expertise is outstanding."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background:linear-gradient(135deg,#7C3AED,#3B82F6)">VS</div>
+              <div>
+                <strong>Vellingiri</strong>
+                <span>Shree Delights</span>
+              </div>
+            </div>
+            <div class="testi-badge">Web Development</div>
+          </div>
+          <div class="testi-card reveal">
+            <div class="testi-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testi-quote">"The mobile app they built for us transformed our customer engagement. Professional team with excellent communication throughout the project."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background:linear-gradient(135deg,#06B6D4,#22C55E)">DF</div>
+              <div>
+                <strong>Dhanabal</strong>
+                <span>FSM</span>
+              </div>
+            </div>
+            <div class="testi-badge">Mobile App</div>
+          </div>
+          <div class="testi-card reveal">
+            <div class="testi-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testi-quote">"Their UI/UX design work brought our vision to life. The team is responsive, creative, and delivers on time every single time."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background:linear-gradient(135deg,#F59E0B,#EF4444)">AP</div>
+              <div>
+                <strong>Ashan</strong>
+                <span>Pawport Transport</span>
+              </div>
+            </div>
+            <div class="testi-badge">UI/UX Design</div>
+          </div>
+          <div class="testi-card reveal">
+            <div class="testi-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testi-quote">"Outstanding work on our e-commerce platform. The performance improvements were incredible - page load times decreased by 60%. Highly recommended!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background:linear-gradient(135deg,#8B5CF6,#06B6D4)">SG</div>
+              <div>
+                <strong>Shanmuga Sundaram</strong>
+                <span>Global Garments</span>
+              </div>
+            </div>
+            <div class="testi-badge">E-Commerce</div>
+          </div>
+        </div>
+        <div class="testi-slider-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SECTION 3 — ABOUT ═══ -->
+  <section class="section-about" id="about">
+    <div class="section-pad">
+      <div class="section-header reveal">
+        <div class="section-header-label">About Us</div>
+        <h2 class="section-title">Who We Are</h2>
+        <p class="section-desc">A passionate team dedicated to building digital solutions that matter.</p>
+      </div>
+      <div class="about-content">
+        <div class="about-story reveal">
+          <!-- Decorative bg elements -->
+          <div class="story-orb story-orb-1"></div>
+          <div class="story-orb story-orb-2"></div>
+
+          <div class="story-grid">
+            <!-- Left: Brand Visual -->
+            <div class="story-visual">
+              <div class="story-brand-card">
+                <div class="story-brand-icon">
+                  <i class="fa-solid fa-bolt"></i>
+                </div>
+                <div class="story-brand-text">
+                  <strong>Vaazhl Tech</strong>
+                  <span>Since 2022</span>
+                </div>
+              </div>
+              <div class="story-timeline">
+                <div class="timeline-dot"></div>
+                <div class="timeline-line"></div>
+                <div class="timeline-dot"></div>
+                <div class="timeline-line"></div>
+                <div class="timeline-dot"></div>
+              </div>
+              <div class="story-badges">
+                <div class="story-badge">
+                  <div class="badge-ring">
+                    <span class="badge-num">25+</span>
+                    <span class="badge-label">Projects</span>
+                  </div>
+                </div>
+                <div class="story-badge">
+                  <div class="badge-ring">
+                    <span class="badge-num">20+</span>
+                    <span class="badge-label">Clients</span>
+                  </div>
+                </div>
+                <div class="story-badge">
+                  <div class="badge-ring">
+                    <span class="badge-num">3+</span>
+                    <span class="badge-label">Years</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Content -->
+            <div class="story-content">
+              <div class="story-tag">Our Story</div>
+              <h3>Crafting digital excellence since <span class="highlight-purple">2022</span></h3>
+              <p>Vaazhl Tech Solutions was founded with a simple mission: to help businesses harness the power of technology. We believe that great software should be accessible, intuitive, and impactful.</p>
+              <p>From startups to established enterprises, we partner with organizations at every stage to design, build, and scale digital products that drive real results.</p>
+              <div class="story-features">
+                <div class="story-feature">
+                  <div class="sf-icon"><i class="fa-solid fa-rocket"></i></div>
+                  <div>
+                    <strong>Innovation First</strong>
+                    <span>Cutting-edge tech stack</span>
+                  </div>
+                </div>
+                <div class="story-feature">
+                  <div class="sf-icon"><i class="fa-solid fa-headset"></i></div>
+                  <div>
+                    <strong>24/7 Support</strong>
+                    <span>Always here to help</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-values-grid reveal">
+          <div class="about-value-card">
+            <div class="about-value-icon">
+              <i class="fa-solid fa-rocket"></i>
+            </div>
+            <h4>Innovation</h4>
+            <p>We stay ahead of the curve, adopting cutting-edge technologies to deliver future-proof solutions.</p>
+          </div>
+          <div class="about-value-card">
+            <div class="about-value-icon">
+              <i class="fa-solid fa-handshake"></i>
+            </div>
+            <h4>Collaboration</h4>
+            <p>We work closely with our clients, treating every project as a true partnership.</p>
+          </div>
+          <div class="about-value-card">
+            <div class="about-value-icon">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <h4>Quality</h4>
+            <p>We never compromise on code quality, performance, or user experience.</p>
+          </div>
+        </div>
+        <div class="about-team reveal">
+          <h3>Meet the Team</h3>
+          <p>Our team of skilled developers, designers, and strategists brings diverse expertise to every project. We're united by our passion for technology and commitment to excellence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SECTION 4 — CONTACT ═══ -->
+  <section class="section-contact" id="contact">
+    <div class="contact-container reveal">
+      <!-- Left Panel - Info -->
+      <div class="contact-left">
+        <div class="contact-left-content">
+          <div class="section-header-label">Reach Us</div>
+          <h2 class="contact-title">Let's Build Something <span class="gradient-text">Great</span></h2>
+          <p class="contact-subtitle">Have a project in mind? Fill out the form and we'll get back to you within 12 hours.</p>
+          
+          <div class="contact-features">
+            <div class="contact-feature">
+              <div class="feature-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="feature-text">
+                <strong>Email Us</strong>
+                <a href="mailto:vaazhltechsolutions@gmail.com">vaazhltechsolutions@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-feature">
+              <div class="feature-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="feature-text">
+                <strong>Location</strong>
+                <span>India</span>
+              </div>
+            </div>
+            <div class="contact-feature">
+              <div class="feature-icon">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div class="feature-text">
+                <strong>Quick Response</strong>
+                <span>Within 12 hours</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Right Panel - Form -->
+      <div class="contact-right">
+        <form class="contact-form-horizontal" id="contactForm">
+          <div class="form-row">
+            <div class="form-group-horizontal">
+              <label class="form-label-h" for="clientName">Full Name</label>
+              <input class="form-input-h" type="text" id="clientName" placeholder="John Doe" required>
+            </div>
+            <div class="form-group-horizontal">
+              <label class="form-label-h" for="clientPhone">Phone</label>
+              <input class="form-input-h" type="tel" id="clientPhone" placeholder="+91 98765 43210" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group-horizontal full-width">
+              <label class="form-label-h" for="clientEmail">Email Address</label>
+              <input class="form-input-h" type="email" id="clientEmail" placeholder="your@email.com" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group-horizontal full-width">
+              <label class="form-label-h" for="clientRequirement">Project Details</label>
+              <textarea class="form-textarea-h" id="clientRequirement" rows="3" placeholder="Tell us about your project requirements..." required></textarea>
+            </div>
+          </div>
+          <div class="form-row">
+            <button type="submit" class="btn-primary form-submit-btn-h" id="submitBtn">
+              <i class="fa-solid fa-paper-plane"></i>
+              Send Message
+            </button>
+          </div>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer-bar">
+    <div class="footer-brand">
+      <i class="fa-solid fa-bolt"></i>
+      <span>Vaazhl Tech Solutions</span>
+    </div>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-contact">
+      <a href="mailto:vaazhltechsolutions@gmail.com">
+        <i class="fa-solid fa-envelope"></i>
+        vaazhltechsolutions@gmail.com
+      </a>
+      <a href="tel:+917904889787">
+        <i class="fa-solid fa-phone"></i>
+        +91 7904889787
+      </a>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Vaazhl Tech Solutions. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
