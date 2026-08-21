@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Light backdrop so the dark+green mark is always legible -->
+  <rect width="200" height="200" rx="48" fill="#F3F3F3"/>
+  <!-- Outer triangle — big, pointing up, dark -->
+  <polygon points="100,28 188,172 12,172" fill="#191A23"/>
+  <!-- Inner triangle — smaller, inverted, pointing down, green -->
+  <polygon points="100,152 84,120 116,120" fill="#B9FF66"/>
+</svg>

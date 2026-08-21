@@ -187,15 +187,22 @@ After creating the templates, note down:
 
 ---
 
-## Step 5: Update main.js
+## Step 5: Update Environment Variables
 
-Replace the placeholder values in `src/main.js`:
+Copy `.env.example` to `.env.local` and fill in your actual values:
 
-```javascript
-const EMAILJS_PUBLIC_KEY  = 'your_actual_public_key';
-const EMAILJS_SERVICE_ID  = 'your_actual_service_id';
-const EMAILJS_TEMPLATE_ID = 'your_notification_template_id';
-const EMAILJS_AUTOREPLY_TEMPLATE_ID = 'your_autoreply_template_id';
+```bash
+cp .env.example .env.local
+```
+
+Then edit `.env.local`:
+
+```
+NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=your_actual_public_key
+NEXT_PUBLIC_EMAILJS_SERVICE_ID=your_actual_service_id
+NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=your_notification_template_id
+NEXT_PUBLIC_EMAILJS_AUTOREPLY_TEMPLATE_ID=your_autoreply_template_id
+NEXT_PUBLIC_COMPANY_EMAIL=vaazhltechsolutions@gmail.com
 ```
 
 ---
