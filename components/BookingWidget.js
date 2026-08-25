@@ -10,6 +10,11 @@ const EMAILJS_TEMPLATE_ID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
 const EMAILJS_AUTOREPLY_TEMPLATE_ID = process.env.NEXT_PUBLIC_EMAILJS_AUTOREPLY_TEMPLATE_ID;
 const COMPANY_EMAIL = process.env.NEXT_PUBLIC_COMPANY_EMAIL || 'vaazhltechsolutions@gmail.com';
 const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL || 'https://calendly.com/vaazhltech/15min';
+const HAS_EMAILJS_CONFIG = Boolean(
+  EMAILJS_PUBLIC_KEY && EMAILJS_PUBLIC_KEY !== 'YOUR_PUBLIC_KEY' &&
+  EMAILJS_SERVICE_ID && EMAILJS_SERVICE_ID !== 'YOUR_SERVICE_ID' &&
+  EMAILJS_TEMPLATE_ID && EMAILJS_TEMPLATE_ID !== 'YOUR_TEMPLATE_ID'
+);
 
 const TIME_SLOTS = [
   '09:00 AM', '09:30 AM', '10:00 AM', '10:30 AM',
@@ -54,8 +59,10 @@ export default function BookingWidget({ bookingOpen, setBookingOpen }) {
   }, []);
 
   useEffect(() => {
-    if (EMAILJS_PUBLIC_KEY && EMAILJS_PUBLIC_KEY !== 'YOUR_PUBLIC_KEY') {
+    if (HAS_EMAILJS_CONFIG) {
       emailjs.init(EMAILJS_PUBLIC_KEY);
+    } else {
+      console.warn('EmailJS: credentials are not configured for this deployment. Falling back to direct email/Calendly flow.');
     }
   }, []);
 
@@ -115,8 +122,13 @@ export default function BookingWidget({ bookingOpen, setBookingOpen }) {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showMsg('Enter a valid email.', 'error');
 
     setIsSubmitting(true);
-    if (!EMAILJS_PUBLIC_KEY || EMAILJS_PUBLIC_KEY === 'YOUR_PUBLIC_KEY') {
-      showMsg('Email service not configured. Reach us at ' + COMPANY_EMAIL, 'error');
+    if (!HAS_EMAILJS_CONFIG) {
+      const fallbackSubject = encodeURIComponent('Consultation Booking Request');
+      const fallbackBody = encodeURIComponent(
+        `Hello Vaazhl Tech,\n\nI would like to book a consultation.\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nPreferred date: ${selectedDate}\nPreferred time: ${selectedTime}\n\nPlease confirm availability.`
+      );
+      showMsg('Email service is not configured for this deployment. Please email us directly at ' + COMPANY_EMAIL, 'error');
+      window.open(`mailto:${COMPANY_EMAIL}?subject=${fallbackSubject}&body=${fallbackBody}`, '_self');
       setIsSubmitting(false);
       return;
     }

@@ -8,6 +8,11 @@ const EMAILJS_SERVICE_ID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
 const EMAILJS_TEMPLATE_ID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
 const EMAILJS_AUTOREPLY_TEMPLATE_ID = process.env.NEXT_PUBLIC_EMAILJS_AUTOREPLY_TEMPLATE_ID;
 const COMPANY_EMAIL = process.env.NEXT_PUBLIC_COMPANY_EMAIL || 'vaazhltechsolutions@gmail.com';
+const HAS_EMAILJS_CONFIG = Boolean(
+  EMAILJS_PUBLIC_KEY && EMAILJS_PUBLIC_KEY !== 'YOUR_PUBLIC_KEY' &&
+  EMAILJS_SERVICE_ID && EMAILJS_SERVICE_ID !== 'YOUR_SERVICE_ID' &&
+  EMAILJS_TEMPLATE_ID && EMAILJS_TEMPLATE_ID !== 'YOUR_TEMPLATE_ID'
+);
 
 export default function Contact() {
   const contactRef = useRef(null);
@@ -21,10 +26,10 @@ export default function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   useEffect(() => {
-    if (EMAILJS_PUBLIC_KEY && EMAILJS_PUBLIC_KEY !== 'YOUR_PUBLIC_KEY') {
+    if (HAS_EMAILJS_CONFIG) {
       emailjs.init(EMAILJS_PUBLIC_KEY);
     } else {
-      console.warn('EmailJS: Please configure your credentials in the .env.local file');
+      console.warn('EmailJS: credentials are not configured for this deployment. Falling back to direct email flow.');
     }
   }, []);
 
@@ -86,8 +91,13 @@ export default function Contact() {
 
     setIsSubmitting(true);
 
-    if (!EMAILJS_PUBLIC_KEY || EMAILJS_PUBLIC_KEY === 'YOUR_PUBLIC_KEY') {
-      showStatus('Email service not configured. Please email us directly at ' + COMPANY_EMAIL, 'error');
+    if (!HAS_EMAILJS_CONFIG) {
+      const fallbackSubject = encodeURIComponent('Project Inquiry');
+      const fallbackBody = encodeURIComponent(
+        `Hello Vaazhl Tech,\n\nI would like to discuss a project.\n\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nProject requirement: ${requirement}\n\nPlease contact me with next steps.`
+      );
+      showStatus('Email service is not configured for this deployment. Please email us directly at ' + COMPANY_EMAIL, 'error');
+      window.open(`mailto:${COMPANY_EMAIL}?subject=${fallbackSubject}&body=${fallbackBody}`, '_self');
       setIsSubmitting(false);
       return;
     }
